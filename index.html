@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Profile row counts, column completeness, and sample values for datasets." />
+  <title>CSV Data Profiler</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Data</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "CSV Data Profiler", "description": "Profile row counts, column completeness, and sample values for datasets.", "category": "Data", "type": "data_tool", "mode": "csv-profile", "placeholder": "Paste JSON/CSV/delimited text here..."};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
